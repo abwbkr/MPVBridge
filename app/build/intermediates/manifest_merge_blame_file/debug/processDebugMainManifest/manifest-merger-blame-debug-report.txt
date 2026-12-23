@@ -1,0 +1,67 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="is.xyz.mpv"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <queries>
+11-->/data/data/com.termux/files/home/MPVBridge/app/src/main/AndroidManifest.xml:2:5-76
+12        <package android:name="app.marlboroadvance.mpvex" />
+12-->/data/data/com.termux/files/home/MPVBridge/app/src/main/AndroidManifest.xml:2:14-66
+12-->/data/data/com.termux/files/home/MPVBridge/app/src/main/AndroidManifest.xml:2:23-63
+13    </queries>
+14
+15    <application
+15-->/data/data/com.termux/files/home/MPVBridge/app/src/main/AndroidManifest.xml:3:5-15:19
+16        android:allowBackup="false"
+16-->/data/data/com.termux/files/home/MPVBridge/app/src/main/AndroidManifest.xml:3:109-136
+17        android:debuggable="true"
+18        android:extractNativeLibs="false"
+19        android:label="MPV Bridge"
+19-->/data/data/com.termux/files/home/MPVBridge/app/src/main/AndroidManifest.xml:3:18-44
+20        android:theme="@android:style/Theme.Material.Light.NoActionBar" >
+20-->/data/data/com.termux/files/home/MPVBridge/app/src/main/AndroidManifest.xml:3:45-108
+21        <activity
+21-->/data/data/com.termux/files/home/MPVBridge/app/src/main/AndroidManifest.xml:4:9-14:20
+22            android:name="is.xyz.mpv.MPVActivity"
+22-->/data/data/com.termux/files/home/MPVBridge/app/src/main/AndroidManifest.xml:4:19-46
+23            android:excludeFromRecents="true"
+23-->/data/data/com.termux/files/home/MPVBridge/app/src/main/AndroidManifest.xml:4:71-104
+24            android:exported="true"
+24-->/data/data/com.termux/files/home/MPVBridge/app/src/main/AndroidManifest.xml:4:47-70
+25            android:noHistory="false" >
+25-->/data/data/com.termux/files/home/MPVBridge/app/src/main/AndroidManifest.xml:4:105-130
+26            <intent-filter>
+26-->/data/data/com.termux/files/home/MPVBridge/app/src/main/AndroidManifest.xml:5:13-13:29
+27                <action android:name="android.intent.action.VIEW" />
+27-->/data/data/com.termux/files/home/MPVBridge/app/src/main/AndroidManifest.xml:6:17-69
+27-->/data/data/com.termux/files/home/MPVBridge/app/src/main/AndroidManifest.xml:6:25-66
+28
+29                <category android:name="android.intent.category.DEFAULT" />
+29-->/data/data/com.termux/files/home/MPVBridge/app/src/main/AndroidManifest.xml:7:17-76
+29-->/data/data/com.termux/files/home/MPVBridge/app/src/main/AndroidManifest.xml:7:27-73
+30
+31                <data android:scheme="http" />
+31-->/data/data/com.termux/files/home/MPVBridge/app/src/main/AndroidManifest.xml:8:17-47
+31-->/data/data/com.termux/files/home/MPVBridge/app/src/main/AndroidManifest.xml:8:23-44
+32                <data android:scheme="https" />
+32-->/data/data/com.termux/files/home/MPVBridge/app/src/main/AndroidManifest.xml:8:17-47
+32-->/data/data/com.termux/files/home/MPVBridge/app/src/main/AndroidManifest.xml:8:23-44
+33                <data android:scheme="content" />
+33-->/data/data/com.termux/files/home/MPVBridge/app/src/main/AndroidManifest.xml:8:17-47
+33-->/data/data/com.termux/files/home/MPVBridge/app/src/main/AndroidManifest.xml:8:23-44
+34                <data android:scheme="file" />
+34-->/data/data/com.termux/files/home/MPVBridge/app/src/main/AndroidManifest.xml:8:17-47
+34-->/data/data/com.termux/files/home/MPVBridge/app/src/main/AndroidManifest.xml:8:23-44
+35                <data android:mimeType="video/*" />
+35-->/data/data/com.termux/files/home/MPVBridge/app/src/main/AndroidManifest.xml:8:17-47
+35-->/data/data/com.termux/files/home/MPVBridge/app/src/main/AndroidManifest.xml:12:23-49
+36            </intent-filter>
+37        </activity>
+38    </application>
+39
+40</manifest>
