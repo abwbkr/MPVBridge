@@ -3,6 +3,8 @@ on:
   workflow_dispatch:
   push:
     branches: [main, master]
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -27,8 +29,13 @@ jobs:
           $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager "platforms;android-34" "build-tools;34.0.0"
           gradle --no-daemon :app:assembleDebug
 
-      - name: Upload APK
-        uses: actions/upload-artifact@v6
+      - name: Rename APK
+        run: cp app/build/outputs/apk/debug/app-debug.apk MPVBridge.apk
+
+      - name: Upload to Releases
+        uses: softprops/action-gh-release@v2
         with:
-          name: MPVBridge-debug-APK
-          path: app/build/outputs/apk/debug/app-debug.apk
+          tag_name: v1.0.0
+          name: MPVBridge v1.0.0
+          files: MPVBridge.apk
+          generate_release_notes: true
